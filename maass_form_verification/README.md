@@ -325,12 +325,24 @@ python src/prime_loader.py
 
 ---
 
-## 📚 Weitere Dokumentation
+## 📚 Dokumentation
 
+### Schnelleinstieg
+- **[QUICK_REFERENCE.md](QUICK_REFERENCE.md)**: 🚀 Häufigste Kommandos, Quick Start, Troubleshooting
+- **[docs/QUICKSTART.md](docs/QUICKSTART.md)**: Ausführlicher Schnelleinstieg-Guide
+
+### Projekt-Übersichten
+- **[EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md)**: 📊 Executive Summary, Kernthesen, Status
+- **[STATUS_REPORT.md](STATUS_REPORT.md)**: ✅ Vollständiger Status-Report aller 9 Phasen
+- **[PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md)**: 📦 Detaillierte Modul-Übersicht
+
+### Technische Details
+- **[SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md)**: 🏗️ Architektur, Datenfluss, Performance
 - **[docs/GEOMETRIC_QUANTIZATION_README.md](docs/GEOMETRIC_QUANTIZATION_README.md)**: Vollständige Theorie & API
-- **[docs/PHASE3_4_README.md](docs/PHASE3_4_README.md)**: Parallelisierung & Big Data
-- **[docs/QUICKSTART.md](docs/QUICKSTART.md)**: Schnelleinstieg-Guide
-- **[main.tex](main.tex)**: Das Paper selbst (LaTeX)
+- **[docs/PHASE3_4_README.md](docs/PHASE3_4_README.md)**: Parallelisierung & Big Data Details
+
+### Paper
+- **[main.tex](main.tex)**: 📄 Das Original-Paper (LaTeX, Quelle aller Formeln)
 
 ---
 
